@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>扫雷游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>💣 扫雷游戏</h1>
+        
+        <div class="controls">
+            <div class="difficulty">
+                <label>难度选择：</label>
+                <select id="difficulty">
+                    <option value="easy">简单 (9×9, 10 雷)</option>
+                    <option value="medium" selected>中等 (16×16, 40 雷)</option>
+                    <option value="hard">困难 (30×16, 99 雷)</option>
+                </select>
+            </div>
+            <button id="new-game">新游戏</button>
+        </div>
+        
+        <div class="status-bar">
+            <div class="mine-count">💣 剩余雷数：<span id="mine-count">40</span></div>
+            <div class="timer">⏱️ 时间：<span id="timer">0</span>秒</div>
+            <div class="game-status" id="game-status"></div>
+        </div>
+        
+        <div class="board" id="board"></div>
+        
+        <div class="instructions">
+            <h3>游戏说明：</h3>
+            <ul>
+                <li>左键点击：翻开格子</li>
+                <li>右键点击：标记/取消标记地雷</li>
+                <li>数字表示周围 8 格中的地雷数量</li>
+                <li>找出所有非地雷格子即可获胜</li>
+            </ul>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
